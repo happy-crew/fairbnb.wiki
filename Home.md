@@ -11,5 +11,3 @@ Welcome to the fairbnb wiki!
 
 ## [Feature 2]
 
-
-## Meeting Notes
