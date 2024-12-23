@@ -1,14 +1,18 @@
 ## Overview
-Copy and paste these lines below to create a new meeting notes entry. Paste the new entry at the top with a line break before and after it.
+This page stores our meeting notes, decisions, and action items so we can refer to them later.
+
+Instructions:
+- Copy and paste these lines below to create a new meeting notes entry.
+- Paste the new entry at the top with a line break before and after it.
 
 > ## Meeting Notes: mm/dd/yyyy
 > Agenda:
 > - Updates
-> - Action Items
+> - Decisions, Action Items
 > - Workshop
 
 ## Meeting 12/23/2024
 Agenda:
 - Updates
-- Action Items
+- Decisions, Action Items
 - Workshop
