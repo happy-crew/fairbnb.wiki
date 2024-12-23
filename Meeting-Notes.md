@@ -22,7 +22,7 @@ Decisions
 
 - 
 
-Actions Items
+Action Items
 
 -
 
