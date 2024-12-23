@@ -7,25 +7,49 @@ Instructions:
 
 ```
 ## Meeting: mm-dd-yyyy
+
 Agenda:
+
 - Updates
 - Workshop
 - Decisions, Action Items
 
-Notes:
+Workshop
+
+- 
+
+Decisions
+
+- 
+
+Actions Items
+
+[] 
+
 ***
 ```
 
 ## Meeting 12-23-2024
+
 Agenda:
+
 - Updates
 - Workshop
 - Decisions, Action Items
 
-Notes:
+Workshop
 
 - Retro
 - Roadmap
 - Backlog Refinement
 - Sprint Planning
+
+Decisions
+
+- 
+
+Action Items
+
+[] 
+
 ***
