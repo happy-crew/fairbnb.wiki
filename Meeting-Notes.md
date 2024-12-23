@@ -1,5 +1,5 @@
 ## Overview
-Copy and paste these lines below to create a new meeting notes section. 
+Copy and paste these lines below to create a new meeting notes entry. Paste the new entry at the top with a line break before and after it.
 
 > ## Meeting Notes: mm/dd/yyyy
 > Agenda:
