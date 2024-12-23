@@ -23,4 +23,9 @@ Agenda:
 - Decisions, Action Items
 
 Notes:
+
+- Retro
+- Roadmap
+- Backlog Refinement
+- Sprint Planning
 ***
