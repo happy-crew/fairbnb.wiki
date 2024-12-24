@@ -20,7 +20,7 @@ Workshop
 
 Decisions
 
-- We will try using GH Wiki to take notes and create knowledge base
+- 
 
 
 Action Items
@@ -29,7 +29,7 @@ Action Items
 
 ***
 ```
-## Meeting: mm-dd-yyyy
+## Meeting: 12-26-2024
 
 Agenda
 
@@ -43,7 +43,7 @@ Workshop
 
 Decisions
 
-- We will try using GH Wiki to take notes and create knowledge base
+- 
 
 
 Action Items
@@ -69,7 +69,7 @@ Workshop
 
 Decisions
 
-- 
+- We will try using GH Wiki to take notes and create knowledge base
 
 Action Items
 
