@@ -20,7 +20,8 @@ Workshop
 
 Decisions
 
-- 
+- We will try using GH Wiki to take notes and create knowledge base
+
 
 Action Items
 
