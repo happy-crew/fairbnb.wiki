@@ -29,6 +29,28 @@ Action Items
 
 ***
 ```
+## Meeting: mm-dd-yyyy
+
+Agenda
+
+- Updates
+- Workshop
+- Decisions, Action Items
+
+Workshop
+
+- 
+
+Decisions
+
+- We will try using GH Wiki to take notes and create knowledge base
+
+
+Action Items
+
+-
+
+***
 
 ## Meeting 12-23-2024
 
