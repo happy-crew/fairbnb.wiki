@@ -2,7 +2,7 @@ Welcome to the fairbnb wiki!
 
 ## OKRs
 
-1. Increase bookings to 100/month.
+1. Increase bookings to 100/month
   - Search listings results page
   - User accounts
   - Bookings
