@@ -10,6 +10,8 @@ Welcome to the fairbnb wiki!
   - Listings: create listing, view listing, search for listings
   - Bookings: book stay, view stay
 
+## Design
+
 - [Business Process Flows](https://app.diagrams.net/#G139_4RYGzsO0H2Tj9V_zOf_NohuvVpzuY#%7B%22pageId%22%3A%22b-B9ec5VebU1wubQzOmH%22%7D)
 
 ## Listings
