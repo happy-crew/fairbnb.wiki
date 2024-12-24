@@ -52,7 +52,7 @@ Action Items
 
 ***
 
-## Meeting 12-23-2024
+## Meeting: 12-23-2024
 
 Agenda
 
