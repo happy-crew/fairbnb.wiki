@@ -6,13 +6,13 @@ Welcome to the fairbnb wiki!
   - Increase nights booked/month to 100 for average price of $100/night
 
 2. Increase nights booked/month to 100
-  - User accounts: register user, log in user
+  - User accounts: register user, log in user, view user portal (stays, listings, settings)
   - Listings: create listing, view listing, search for listings
-  - Bookings: book nights on listing
+  - Bookings: book stay, view stay
 
+- [Business Process Flows](https://app.diagrams.net/#G139_4RYGzsO0H2Tj9V_zOf_NohuvVpzuY#%7B%22pageId%22%3A%22b-B9ec5VebU1wubQzOmH%22%7D)
 
 ## Listings
-- [Design](link)
 - [FE](link)
 - [BE](https://app.diagrams.net/#G1CwW36tF457FoRmfQWRopR_EqYCGjgWrL#%7B%22pageId%22%3A%22Z7rtub9KlG-jBBBot0Zz%22%7D)
 
