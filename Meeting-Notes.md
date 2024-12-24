@@ -69,8 +69,9 @@ Workshop
 
 Decisions
 
-- We will meet 2x/week in early AM, see how it goes
-- We will try using GH Wiki to take notes and create knowledge base
+- Meet 2x/week in early AM, see how it goes
+- Use GH Wiki to take notes and create knowledge base
+- Use GH Project to manage roadmap, backlog, and sprints
 
 Action Items
 
