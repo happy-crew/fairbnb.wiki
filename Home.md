@@ -2,15 +2,16 @@ Welcome to the fairbnb wiki!
 
 ## OKRs
 
-1. Increase bookings to 100/month
-  - Search listings results page
-  - User accounts
-  - Bookings
+1. Increase revenue/month to $10,000
+  - Increase nights booked/month to 100 for average price of $100/night
 
-2. Objective 2
+2. Increase nights booked/month to 100
+  - User accounts: register user, log in user
+  - Listings: create listing, view listing, search for listings
+  - Bookings: book nights on listing
 
 
-## Listing Search Results
+## Listings
 - [Design](link)
 - [FE](link)
 - [BE](link)
