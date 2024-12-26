@@ -20,7 +20,8 @@ Workshop
 
 Decisions
 
-- 
+- Use built-in fetch method to make http requests
+- Name PRs w/ convention "feat:, fix:, chore:"
 
 
 Action Items
@@ -39,16 +40,20 @@ Agenda
 
 Workshop
 
-- 
+- Drafted PR for get listings, also change in BE 
+- Reviewed GH CLI for creating and viewing PRs
+- Reviewed CoPilot Edits and Chat
 
 Decisions
 
-- 
+- Use built-in fetch() to make http request to get listings
+- Use naming convention for PRs (feat:, fix:, chore:)
 
 
 Action Items
 
--
+- Chao: push get listings fetch
+- Winston: review and test changes to DB model and Alembic revision
 
 ***
 
