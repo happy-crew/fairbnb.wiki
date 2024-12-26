@@ -44,6 +44,7 @@ Workshop
 - Reviewed GH CLI for creating and viewing PRs
 - Reviewed CoPilot Edits and Chat
 - Reviewed business process flows
+- GH Wiki simple and convenient, but very limited for edit and search
 
 Decisions
 
@@ -58,6 +59,7 @@ Action Items
 - Winston: review and test changes to DB model and Alembic revision
 - Team: give feedback on [business process flows](https://app.diagrams.net/#G139_4RYGzsO0H2Tj9V_zOf_NohuvVpzuY#%7B%22pageId%22%3A%22b-B9ec5VebU1wubQzOmH%22%7D)
 - Winston: set up Figma project and add Chao, James
+- Winston: explore better KB and PM tools (Confluence, Notion, etc.)
 
 ***
 
