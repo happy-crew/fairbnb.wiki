@@ -49,12 +49,15 @@ Decisions
 
 - Use built-in fetch() to make http request to get listings
 - Use naming convention for PRs (feat:, fix:, chore:)
+- Use Figma for process flows and wireframes over draw.io
 
 
 Action Items
 
 - Chao: push get listings fetch
 - Winston: review and test changes to DB model and Alembic revision
+- Team: give feedback on [business process flows](https://app.diagrams.net/#G139_4RYGzsO0H2Tj9V_zOf_NohuvVpzuY#%7B%22pageId%22%3A%22b-B9ec5VebU1wubQzOmH%22%7D)
+- Winston: set up Figma project and add Chao, James
 
 ***
 
