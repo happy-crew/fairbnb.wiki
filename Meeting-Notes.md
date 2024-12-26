@@ -43,6 +43,7 @@ Workshop
 - Drafted PR for get listings, also change in BE 
 - Reviewed GH CLI for creating and viewing PRs
 - Reviewed CoPilot Edits and Chat
+- Reviewed business process flows
 
 Decisions
 
